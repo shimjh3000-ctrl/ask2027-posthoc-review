@@ -1,0 +1,21 @@
+{
+  "schema": "jarvis_bio_signature_search_audit/v1",
+  "searched_at": "2026-12-23",
+  "compounds": {
+    "AMN 082 dihydrochloride": {
+      "status": "no_measured_signature_exists_in_searched_sources",
+      "sources_searched": [
+        {"source": "LINCS L1000 Chemical Perturbations (via Enrichr LINCS_L1000_Chem_Pert libraries, 33,126 terms)",
+         "query": "amn / mglur / phenylethynyl / memant / mpep",
+         "result": "not present (AMN082, mGluR5-selective ligands absent; only unrelated hits)"},
+        {"source": "NCBI GEO DataSets (E-utilities db=gds)",
+         "query": "AMN082", "result": "0 series"},
+        {"source": "NCBI GEO Data Sets (E-utilities db=gds)",
+         "query": "AMN-082", "result": "0 series"},
+        {"source": "EBI ArrayExpress", "query": "AMN082", "result": "no perturbation expression experiment"}
+      ],
+      "decision": "no_substitute_signature_used",
+      "note": "Memantine (present in L1000, CPC020) is a DIFFERENT compound (NMDA antagonist, not the mGluR5 PAM AMN 082) and was deliberately NOT used as a proxy. The candidate remains not_assessable at the transcriptional level until a direct measured signature (in-house RNA-seq or new public deposit) becomes available."
+    }
+  }
+}

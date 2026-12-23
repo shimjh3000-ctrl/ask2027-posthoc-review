@@ -1,0 +1,25 @@
+{
+  "gene": "MDM2",
+  "uniprot_id": "Q00987",
+  "protein_name": "E3 ubiquitin-protein ligase Mdm2",
+  "status": "ok",
+  "tool": "AlphaFold Monomer v2.0 pipeline",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "global_plddt": 62.59,
+  "fraction_plddt_very_low": 0.477,
+  "fraction_plddt_low": 0.143,
+  "fraction_plddt_confident": 0.086,
+  "fraction_plddt_very_high": 0.295,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q00987-F1-model_v6.pdb",
+  "license": "CC BY 4.0",
+  "not_evidence_of": [
+    "drug_binding",
+    "causal_target_relationship",
+    "therapeutic_effect",
+    "cell_viability_effect"
+  ],
+  "interpretation": "Structural reference only. Global pLDDT is local coordinate confidence; it says nothing about drug binding, causal targeting, or therapeutic effect.",
+  "fetched_at": "2026-12-23T09:15:45Z",
+  "payload_sha256": "37d721a70cd71da01b57b16fe4992726a2493b6818850898c6497d6c79ea933c"
+}

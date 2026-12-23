@@ -1,0 +1,21 @@
+{
+  "source": "ASK-2027-Bio-CoScientist docs/evidence-cards.md (rank frozen before literature review; compliance: literature never entered model scoring)",
+  "reviewed_at": "2026-12-18",
+  "novelty_classes": {
+    "direct_evidence": [],
+    "pathway_level_indirect": ["Vincristine|COPB2", "Vincristine|RPS4X", "Vincristine|COPB1", "Vincristine|RPS11", "Vincristine|MDM2", "Gemcitabine hydrochloride|RPS11", "Vincristine|COPA"],
+    "unreported_in_literature_novel": ["Gemcitabine hydrochloride|COPB2", "AMN 082 dihydrochloride|MDM2", "AMN 082 dihydrochloride|COPB2"]
+  },
+  "pairs": {
+    "Vincristine|COPB2": {"grade": "B+", "mechanism": "microtubule collapse -> vesicle/secretory transport disruption; COPI coatomer Golgi-ER retrieval"},
+    "Vincristine|RPS4X": {"grade": "B", "mechanism": "vinca alkaloid translation-initiation inhibition + ribosomal stress granules; 40S subunit"},
+    "Vincristine|COPB1": {"grade": "B+", "mechanism": "same COPI logic, beta' subunit of ER-Golgi retrieval"},
+    "Vincristine|RPS11": {"grade": "B", "mechanism": "ribosome biogenesis inhibition -> 5S RNP-MDM2-p53 axis"},
+    "Gemcitabine hydrochloride|COPB2": {"grade": "C", "mechanism": "no direct report; indirect inference only — novel candidate"},
+    "Vincristine|MDM2": {"grade": "B", "mechanism": "ribosomal/nucleolar stress -> MDM2 sequestration -> p53 activation"},
+    "Gemcitabine hydrochloride|RPS11": {"grade": "B", "mechanism": "nucleotide stress overlapping ribosomal stress signaling"},
+    "AMN 082 dihydrochloride|MDM2": {"grade": "C+", "mechanism": "no direct pair report; indirect inference — novel candidate"},
+    "AMN 082 dihydrochloride|COPB2": {"grade": "C", "mechanism": "no direct pair report; indirect inference — novel candidate"},
+    "Vincristine|COPA": {"grade": "B+", "mechanism": "COPI alpha subunit, same vesicle transport axis"}
+  }
+}

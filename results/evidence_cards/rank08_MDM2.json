@@ -1,0 +1,132 @@
+{
+  "schema": "jarvis_bio_evidence_card/v1",
+  "candidate": {
+    "compound": "AMN 082 dihydrochloride",
+    "gene": "MDM2",
+    "official_rank": 8
+  },
+  "official_image_evidence": {
+    "mean_cosine": 0.6279,
+    "dose_consistency": 1.0,
+    "max_conc_cosine": 0.5229,
+    "n_concentrations": 8,
+    "frozen": true
+  },
+  "literature_evidence": {
+    "grade": "C+",
+    "mechanism": "no direct pair report; indirect inference — novel candidate",
+    "novelty_class": "unreported_in_literature_novel",
+    "reviewed_post_ranking": true
+  },
+  "structural_reference": {
+    "status": "ok",
+    "uniprot_id": "Q00987",
+    "global_plddt": 62.59,
+    "model_version": 6,
+    "grade": "reference_moderate",
+    "is_evidence_of_binding_or_efficacy": false
+  },
+  "transcriptional_hypothesis": {
+    "module": "CellGemma",
+    "verdict": "inference_complete",
+    "gates": {
+      "baseline_transcriptome": true,
+      "decoder_available": true,
+      "endpoint_configured": true,
+      "device": "cpu"
+    },
+    "predicted_DEG": {
+      "NBPF10": -1.0,
+      "GLI1": 0.5,
+      "METTL6": 0.3333,
+      "NLRC3": -0.25,
+      "REEP2": 0.2,
+      "GNRH2": 0.1667,
+      "PAXIP1": 0.1429,
+      "GALR3": 0.125,
+      "STK33": 0.1111,
+      "PDZK1": -0.1,
+      "NACA": -0.0909,
+      "FBLN2": 0.0833,
+      "MMP25": 0.0769,
+      "TGFBI": -0.0714,
+      "NSFL1C": 0.0667,
+      "SLC4A2": 0.0625,
+      "KCTD17": -0.0588,
+      "ILK": 0.0556,
+      "ZNF697": 0.0526,
+      "ANKRD52": -0.05,
+      "VGLL4": 0.0476,
+      "PDPK1": -0.0455,
+      "SKP1": 0.0435,
+      "TRIB3": -0.0417,
+      "REPIN1": -0.04,
+      "RBFOX2": -0.0385,
+      "HBG2": 0.037,
+      "TSPAN2": 0.0357,
+      "RAB5B": -0.0345,
+      "IL17RE": 0.0333,
+      "CASKIN1": 0.0323,
+      "RAD50": 0.0312,
+      "ZNF236": -0.0303,
+      "ZNF786": -0.0294,
+      "PISD": -0.0286,
+      "SLC22A18": -0.0278,
+      "MAGI3": -0.027,
+      "PDE1B": -0.0263,
+      "THUMPD3": -0.0256,
+      "NDUFB10": -0.025,
+      "SLC27A6": -0.0244,
+      "TMX3": -0.0238,
+      "TMEM139": -0.0233,
+      "DUSP18": -0.0227,
+      "TOLLIP": -0.0222,
+      "TMIGD3": -0.0217,
+      "HOXC10": -0.0213,
+      "TRNT1": -0.0208,
+      "IFT140": -0.0204,
+      "SNX2": -0.02
+    },
+    "pathway_shadow_score": {
+      "G2M_checkpoint": NaN,
+      "E2F_targets": NaN,
+      "ribosome_stress_p53": NaN,
+      "vesicle_transport_COPI": NaN,
+      "ER_golgi_trafficking": NaN
+    },
+    "gpu_free_fallback": {
+      "module": "l1000_reference",
+      "compound": "AMN 082 dihydrochloride",
+      "verdict": "not_assessable",
+      "reason": "Systematic repository search found NO measured perturbation signature for this compound (LINCS L1000, GEO, ArrayExpress). No proxy compound was substituted. Verdict is an audited data gap, not a missing lookup.",
+      "search_audit": {
+        "status": "no_measured_signature_exists_in_searched_sources",
+        "sources_searched": [
+          {
+            "source": "LINCS L1000 Chemical Perturbations (via Enrichr LINCS_L1000_Chem_Pert libraries, 33,126 terms)",
+            "query": "amn / mglur / phenylethynyl / memant / mpep",
+            "result": "not present (AMN082, mGluR5-selective ligands absent; only unrelated hits)"
+          },
+          {
+            "source": "NCBI GEO DataSets (E-utilities db=gds)",
+            "query": "AMN082",
+            "result": "0 series"
+          },
+          {
+            "source": "NCBI GEO Data Sets (E-utilities db=gds)",
+            "query": "AMN-082",
+            "result": "0 series"
+          },
+          {
+            "source": "EBI ArrayExpress",
+            "query": "AMN082",
+            "result": "no perturbation expression experiment"
+          }
+        ],
+        "decision": "no_substitute_signature_used",
+        "note": "Memantine (present in L1000, CPC020) is a DIFFERENT compound (NMDA antagonist, not the mGluR5 PAM AMN 082) and was deliberately NOT used as a proxy. The candidate remains not_assessable at the transcriptional level until a direct measured signature (in-house RNA-seq or new public deposit) becomes available."
+      }
+    }
+  },
+  "separation_statement": "Image ranking frozen before this card. External modules are post-hoc and one-directional; disabling them cannot change the official score or rank."
+}

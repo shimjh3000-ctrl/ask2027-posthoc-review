@@ -1,0 +1,25 @@
+{
+  "gene": "RPS11",
+  "uniprot_id": "P62280",
+  "protein_name": "Small ribosomal subunit protein uS17",
+  "status": "ok",
+  "tool": "AlphaFold Monomer v2.0 pipeline",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "global_plddt": 88.06,
+  "fraction_plddt_very_low": 0.0,
+  "fraction_plddt_low": 0.146,
+  "fraction_plddt_confident": 0.184,
+  "fraction_plddt_very_high": 0.671,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P62280-F1-model_v6.pdb",
+  "license": "CC BY 4.0",
+  "not_evidence_of": [
+    "drug_binding",
+    "causal_target_relationship",
+    "therapeutic_effect",
+    "cell_viability_effect"
+  ],
+  "interpretation": "Structural reference only. Global pLDDT is local coordinate confidence; it says nothing about drug binding, causal targeting, or therapeutic effect.",
+  "fetched_at": "2026-12-23T09:15:44Z",
+  "payload_sha256": "62db17bff29963a698e102241178e24bd5edbfa9937f75cfaaeb28a6d1f9907a"
+}

@@ -1,0 +1,22 @@
+{
+  "pipeline_version": "0.1.0",
+  "official_ranking_fingerprint": "de7ca60798ecfef32930b0f71e22c8f254fc50f627641b259de3937051615728",
+  "n_cards": 10,
+  "cellgemma_verdicts": {
+    "COPB2": "inference_complete",
+    "RPS4X": "inference_complete",
+    "COPB1": "inference_complete",
+    "RPS11": "inference_complete",
+    "MDM2": "inference_complete",
+    "COPA": "inference_complete"
+  },
+  "alphafold_status": {
+    "COPB2": "ok",
+    "RPS4X": "ok",
+    "COPB1": "ok",
+    "RPS11": "ok",
+    "MDM2": "ok",
+    "COPA": "ok"
+  },
+  "ledger_entries": 73
+}

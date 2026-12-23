@@ -1,0 +1,25 @@
+{
+  "gene": "COPA",
+  "uniprot_id": "P53621",
+  "protein_name": "Coatomer subunit alpha",
+  "status": "ok",
+  "tool": "AlphaFold Monomer v2.0 pipeline",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "global_plddt": 83.12,
+  "fraction_plddt_very_low": 0.088,
+  "fraction_plddt_low": 0.035,
+  "fraction_plddt_confident": 0.422,
+  "fraction_plddt_very_high": 0.455,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P53621-F1-model_v6.pdb",
+  "license": "CC BY 4.0",
+  "not_evidence_of": [
+    "drug_binding",
+    "causal_target_relationship",
+    "therapeutic_effect",
+    "cell_viability_effect"
+  ],
+  "interpretation": "Structural reference only. Global pLDDT is local coordinate confidence; it says nothing about drug binding, causal targeting, or therapeutic effect.",
+  "fetched_at": "2026-12-23T09:15:46Z",
+  "payload_sha256": "f276b383219246a6d73919adf9544163406fdd5131611f77bc5ab0e09c7e09da"
+}

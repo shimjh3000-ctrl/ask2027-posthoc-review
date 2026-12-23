@@ -1,0 +1,25 @@
+{
+  "gene": "RPS4X",
+  "uniprot_id": "P62701",
+  "protein_name": "Small ribosomal subunit protein eS4, X isoform",
+  "status": "ok",
+  "tool": "AlphaFold Monomer v2.0 pipeline",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "global_plddt": 95.56,
+  "fraction_plddt_very_low": 0.0,
+  "fraction_plddt_low": 0.004,
+  "fraction_plddt_confident": 0.027,
+  "fraction_plddt_very_high": 0.97,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P62701-F1-model_v6.pdb",
+  "license": "CC BY 4.0",
+  "not_evidence_of": [
+    "drug_binding",
+    "causal_target_relationship",
+    "therapeutic_effect",
+    "cell_viability_effect"
+  ],
+  "interpretation": "Structural reference only. Global pLDDT is local coordinate confidence; it says nothing about drug binding, causal targeting, or therapeutic effect.",
+  "fetched_at": "2026-12-23T09:15:43Z",
+  "payload_sha256": "82644f32dfe268921672df0428bea86d64b561f8950c6227d2c738d34c9c1d38"
+}

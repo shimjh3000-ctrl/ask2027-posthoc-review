@@ -1,0 +1,25 @@
+{
+  "gene": "COPB2",
+  "uniprot_id": "P35606",
+  "protein_name": "Coatomer subunit beta'",
+  "status": "ok",
+  "tool": "AlphaFold Monomer v2.0 pipeline",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "global_plddt": 86.5,
+  "fraction_plddt_very_low": 0.068,
+  "fraction_plddt_low": 0.015,
+  "fraction_plddt_confident": 0.308,
+  "fraction_plddt_very_high": 0.608,
+  "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P35606-F1-model_v6.pdb",
+  "license": "CC BY 4.0",
+  "not_evidence_of": [
+    "drug_binding",
+    "causal_target_relationship",
+    "therapeutic_effect",
+    "cell_viability_effect"
+  ],
+  "interpretation": "Structural reference only. Global pLDDT is local coordinate confidence; it says nothing about drug binding, causal targeting, or therapeutic effect.",
+  "fetched_at": "2026-12-23T09:15:43Z",
+  "payload_sha256": "932e2a276d9732ea5239e9f991405d2054b8ccaced6324e8d97c8c965ae0ec21"
+}

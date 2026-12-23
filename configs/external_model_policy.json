@@ -1,0 +1,38 @@
+{
+  "schema": "jarvis_bio_external_model_policy/v1",
+  "official_path_guard": {
+    "ranking_immutable": true,
+    "external_modules_may_modify_ranking": false,
+    "regression_required": "tests/test_pipeline.py::TestIsolation",
+    "on_external_failure": "degrade_to_not_assessable_keep_frozen_rank"
+  },
+  "alphafold": {
+    "enabled": true,
+    "license": "CC BY 4.0",
+    "role": "structural_reference_only",
+    "not_evidence_of": ["drug_binding", "causal_target_relationship", "therapeutic_effect"],
+    "kinome": {"license": "CC BY-NC 4.0", "zone": "research_only", "commercial_features": false}
+  },
+  "cellgemma": {
+    "enabled": true,
+    "license": "Apache-2.0 (model weights)",
+    "role": "posthoc_transcriptional_hypothesis",
+    "gates_required": ["baseline_transcriptome", "decoder_available", "endpoint_configured"],
+    "clinical_use": false,
+    "shadow_score": {
+      "active": true,
+      "affects_official_ranking": false,
+      "promotion_gate": "independent observational validation of pathway-concordance utility, preregistered, reviewed by researcher"
+    }
+  },
+  "literature": {
+    "review_timing": "after_ranking_frozen_only",
+    "never_enters_training_or_scoring": true
+  },
+  "evidence_grading": {
+    "A": "direct literature evidence, same drug-gene pair",
+    "B": "adjacent mechanism evidence",
+    "C": "indirect inference only",
+    "separate_streams": ["image_frozen", "literature", "structure_reference", "transcriptional_prediction", "wetlab_observation"]
+  }
+}

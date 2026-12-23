@@ -1,0 +1,111 @@
+{
+  "schema": "jarvis_bio_evidence_card/v1",
+  "candidate": {
+    "compound": "Gemcitabine hydrochloride",
+    "gene": "COPB2",
+    "official_rank": 5
+  },
+  "official_image_evidence": {
+    "mean_cosine": 0.636,
+    "dose_consistency": 1.0,
+    "max_conc_cosine": 0.6758,
+    "n_concentrations": 8,
+    "frozen": true
+  },
+  "literature_evidence": {
+    "grade": "C",
+    "mechanism": "no direct report; indirect inference only — novel candidate",
+    "novelty_class": "unreported_in_literature_novel",
+    "reviewed_post_ranking": true
+  },
+  "structural_reference": {
+    "status": "ok",
+    "uniprot_id": "P35606",
+    "global_plddt": 86.5,
+    "model_version": 6,
+    "grade": "reference_good",
+    "is_evidence_of_binding_or_efficacy": false
+  },
+  "transcriptional_hypothesis": {
+    "module": "CellGemma",
+    "verdict": "inference_complete",
+    "gates": {
+      "baseline_transcriptome": true,
+      "decoder_available": true,
+      "endpoint_configured": true,
+      "device": "cpu"
+    },
+    "predicted_DEG": {
+      "TPM3": 1.0,
+      "DUSP6": -0.5,
+      "ZBTB47": 0.3333,
+      "ANKS4B": -0.25,
+      "TCERG1": 0.2,
+      "PLAGL2": 0.1667,
+      "ZFX": 0.1429,
+      "FAM118A": -0.125,
+      "APIP": 0.1111,
+      "SNAPIN": -0.1,
+      "LIN7A": 0.0909,
+      "EIF1B": -0.0833,
+      "SYT17": -0.0769,
+      "PCDH12": -0.0714,
+      "NANP": -0.0667,
+      "EIF1AX": -0.0625,
+      "TTLL1": -0.0588,
+      "PRRG4": -0.0556,
+      "S100A11": -0.0526,
+      "KRR1": 0.05,
+      "XYLB": -0.0476,
+      "MYH11": -0.0455,
+      "PCDHGB5": -0.0435,
+      "THBD": 0.0417,
+      "REPS2": 0.04,
+      "WBP2NL": 0.0385,
+      "CCDC34": 0.037,
+      "RFX5": 0.0357,
+      "CNOT2": 0.0345,
+      "TRANK1": -0.0333,
+      "SHISA9": 0.0323,
+      "PCDHB11": 0.0312,
+      "MGME1": -0.0303,
+      "MOSPD2": -0.0294,
+      "TEF": -0.0286,
+      "UEVLD": -0.0278,
+      "CERS2": -0.027,
+      "MDM1": -0.0263,
+      "CMTM7": -0.0256,
+      "TVP23A": -0.025,
+      "PCDHA7": -0.0244,
+      "JAG1": -0.0238,
+      "ARHGAP6": -0.0233,
+      "CACNA1I": -0.0227,
+      "RPS13": -0.0222,
+      "CIART": -0.0217,
+      "TBK1": -0.0213,
+      "NGLY1": -0.0208,
+      "SEC14L5": -0.0204,
+      "EIF4EBP3": -0.02
+    },
+    "pathway_shadow_score": {
+      "G2M_checkpoint": NaN,
+      "E2F_targets": NaN,
+      "ribosome_stress_p53": NaN,
+      "vesicle_transport_COPI": NaN,
+      "ER_golgi_trafficking": NaN
+    },
+    "gpu_free_fallback": {
+      "module": "l1000_reference",
+      "compound": "Gemcitabine hydrochloride",
+      "verdict": "observed_reference_available",
+      "evidence_type": "measured_L1000_signature (not model prediction)",
+      "n_landmark_genes": 1129,
+      "pathway_scores": {
+        "G2M_checkpoint": 0.0,
+        "ribosome_stress_p53": 1.0,
+        "vesicle_transport_COPI": -1.0
+      }
+    }
+  },
+  "separation_statement": "Image ranking frozen before this card. External modules are post-hoc and one-directional; disabling them cannot change the official score or rank."
+}

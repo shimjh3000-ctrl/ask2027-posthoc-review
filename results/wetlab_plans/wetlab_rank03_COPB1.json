@@ -1,0 +1,50 @@
+{
+  "schema": "jarvis_wetlab_plan/v1",
+  "candidate": {
+    "compound": "Vincristine",
+    "gene": "COPB1",
+    "official_rank": 3
+  },
+  "arms": [
+    {
+      "arm": "vehicle_control",
+      "description": "DMSO vehicle, wild type"
+    },
+    {
+      "arm": "drug_only",
+      "description": "Vincristine dose-response, >=4 concentrations"
+    },
+    {
+      "arm": "gene_only",
+      "description": "COPB1 CRISPR KO / siRNA depletion"
+    },
+    {
+      "arm": "combined",
+      "description": "Vincristine + COPB1 depletion"
+    },
+    {
+      "arm": "rescue",
+      "description": "COPB1 re-expression in KO background (if feasible)"
+    }
+  ],
+  "timepoints": [
+    "24 h",
+    "48 h",
+    "72 h"
+  ],
+  "readouts": [
+    "Cell Painting morphology + embedding distance to frozen profiles",
+    "Viability (CellTiter-Glo) for cytotoxicity deconfounding",
+    "qPCR / immunoblot of pathway marker genes"
+  ],
+  "success_criteria": [
+    "Vincristine and COPB1 depletion embeddings move in the same direction from control (cosine > null 95th percentile)",
+    "Combined arm is not additive-with-toxicity only (interaction term significant after viability correction)"
+  ],
+  "falsification_criteria": [
+    "Removing COPB1 (CRISPR KO / siRNA) does not shift the Vincristine phenotype embedding toward the combined-treatment position -> phenotypic similarity is non-specific stress, weakening the Vincristine-COPB1 link.",
+    "An unrelated perturbation reproducing the same morphology (e.g. general cytotoxicity) shows equal similarity to COPB1 KO -> shared-stress alternative explanation supported.",
+    "Vincristine effect persists unchanged in COPB1-depleted cells -> no epistatic interaction; indirect co-phenotype only."
+  ],
+  "preregistration_note": "Freeze this plan and criteria BEFORE data collection; register in the audit ledger; results feed back into the ledger, not into the frozen ASK ranking."
+}
